@@ -1,0 +1,1 @@
+text = input("Zadej text: "); binarni = " ".join(format(ord(znak), "08b") for znak in text); print("Text v binární soustavě:"); print(binarni)
