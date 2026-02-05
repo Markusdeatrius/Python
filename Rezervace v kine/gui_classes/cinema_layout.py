@@ -1,12 +1,16 @@
 from tkinter import *
 from tkinter import messagebox
 from datetime import datetime
-from base_classes.cinema import Cinema
+from ../base_classes.cinema import Cinema
+from base_layout import BaseLayout
 
 DEFAULT_COLUMNS = 8  # kolik sloupcu bude v rozlozeni sedadel
 
 class CinemaLayout:
     def __init__(self, cinema: Cinema, window: Tk):
+        super().__init__(window, on_close)
+        self.cinema = cinema
+        self.window = window
         self.cinema = cinema
         self.window = window
 

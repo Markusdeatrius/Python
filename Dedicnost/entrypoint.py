@@ -1,10 +1,12 @@
 from cat import *
 from dog import *
+from snake import *
 from random import *
 
 animals = {
     'cat': Cat(),
-    'dog': Dog()
+    'dog': Dog(),
+    'snake': Snake()
 }
 
 while True:
